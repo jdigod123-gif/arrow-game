@@ -1,0 +1,6 @@
+{
+  "name": "Arrow Escape",
+  "description": "A tactile 60fps directional arrow-escape silhouette puzzle game with Gen-Z themes, procedural ASMR audio, 55+ guaranteed-solvable levels, Daily Challenge mode, and unlockable skins.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

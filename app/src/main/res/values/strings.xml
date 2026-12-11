@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Arrow Escape</string>
+    <string name="cd_home">Return to home screen</string>
+    <string name="cd_back">Go back</string>
+    <string name="cd_leaderboard">Open high score leaderboard</string>
+    <string name="cd_two_player">Start two player battle</string>
+    <string name="cd_menu">Open level menu</string>
+    <string name="cd_theme_switcher">Switch visual theme</string>
+    <string name="cd_sound_toggle">Toggle sound effects and haptics</string>
+    <string name="cd_music_toggle">Toggle background music</string>
+    <string name="cd_shop">Open skins and themes shop</string>
+    <string name="cd_hint">Use smart hint</string>
+    <string name="cd_nudge">Shuffle or nudge arrows</string>
+    <string name="cd_restart">Restart level</string>
+    <string name="cd_recenter">Re-center puzzle board</string>
+    <string name="cd_daily_challenge">Play daily challenge</string>
+    <string name="cd_close">Close dialog</string>
+    <string name="cd_share">Share result card</string>
+    <string name="ad_banner_placeholder">AdMob Banner • 320×50</string>
+</resources>
